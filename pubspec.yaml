@@ -1,0 +1,19 @@
+name: pill_box_reminder
+description: A simple Wi-Fi pill box reminder controller.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  fl_chart: ^0.70.2
+  supabase_flutter: ^2.18.3
+flutter:
+  uses-material-design: true
+  assets:
+    - images/brand_logo.jpg
